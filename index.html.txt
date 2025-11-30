@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlobalRoad Safety | Highway Guardrail Manufacturer</title>
+    <meta name="description" content="Professional manufacturer of AASHTO M180 & EN1317 Highway Guardrails. W-Beam, Thrie-Beam, and Post systems. Direct factory export.">
+    <style>
+        /* --- 1. 全局样式设置 (Global Styles) --- */
+        :root {
+            --primary-blue: #003366; /* 工业深蓝：代表信任与专业 */
+            --safety-yellow: #FFCC00; /* 交通黄：代表警示与安全 */
+            --light-gray: #f4f4f4;
+            --text-dark: #333;
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Helvetica Neue', Arial, sans-serif; }
+        body { color: var(--text-dark); line-height: 1.6; }
+        a { text-decoration: none; transition: 0.3s; }
+        ul { list-style: none; }
+
+        /* --- 2. 顶部导航 (Navigation) --- */
+        header { background: var(--white); box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
+        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 15px 20px; }
+        .logo { font-size: 24px; font-weight: 800; color: var(--primary-blue); display: flex; align-items: center; }
+        .logo span { color: var(--safety-yellow); margin-left: 5px; }
+        
+        .nav-menu { display: flex; gap: 30px; }
+        .nav-menu a { color: var(--text-dark); font-weight: 600; font-size: 15px; }
+        .nav-menu a:hover { color: var(--primary-blue); }
+        
+        .btn-quote { background: var(--primary-blue); color: var(--white) !important; padding: 10px 25px; border-radius: 4px; }
+        .btn-quote:hover { background: #002244; }
+
+        /* --- 3. 首屏海报 (Hero Section) --- */
+        .hero {
+            background: linear-gradient(rgba(0, 51, 102, 0.7), rgba(0, 51, 102, 0.7)), url('https://placehold.co/1920x800/222/999?text=Highway+Guardrail+Project+Image');
+            background-size: cover; background-position: center;
+            height: 600px; display: flex; align-items: center; justify-content: center; text-align: center; color: var(--white); padding: 0 20px;
+        }
+        .hero h1 { font-size: 48px; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 1px; }
+        .hero p { font-size: 20px; margin-bottom: 40px; max-width: 800px; margin-left: auto; margin-right: auto; }
+        .hero-btn { background: var(--safety-yellow); color: #000; padding: 15px 40px; font-size: 18px; font-weight: bold; border-radius: 4px; border: none; cursor: pointer; }
+        .hero-btn:hover { background: #e6b800; }
+
+        /* --- 4. 信任条 (Trust Bar) --- */
+        .trust-bar { background: var(--light-gray); padding: 30px 0; text-align: center; }
+        .trust-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-around; flex-wrap: wrap; gap: 20px; }
+        .trust-item { font-weight: bold; color: var(--primary-blue); display: flex; align-items: center; gap: 10px; }
+
+        /* --- 5. 产品部分 (Products) --- */
+        .section { padding: 80px 20px; max-width: 1200px; margin: 0 auto; }
+        .section-header { text-align: center; margin-bottom: 50px; }
+        .section-header h2 { font-size: 36px; color: var(--primary-blue); margin-bottom: 10px; }
+        .section-header p { color: #666; }
+
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 40px; }
+        .product-card { border: 1px solid #eee; border-radius: 8px; overflow: hidden; transition: 0.3s; background: var(--white); }
+        .product-card:hover { box-shadow: 0 10px 30px rgba(0,0,0,0.1); transform: translateY(-5px); }
+        
+        .product-img { width: 100%; height: 250px; background: #ddd; object-fit: cover; }
+        .product-content { padding: 25px; }
+        .product-content h3 { font-size: 22px; color: var(--primary-blue); margin-bottom: 15px; }
+        .specs-list { margin-bottom: 20px; font-size: 14px; color: #555; }
+        .specs-list li { margin-bottom: 8px; padding-left: 20px; position: relative; }
+        .specs-list li::before { content: "✓"; color: var(--safety-yellow); font-weight: bold; position: absolute; left: 0; }
+        
+        .btn-link { color: var(--primary-blue); font-weight: bold; text-decoration: underline; }
+
+        /* --- 6. 技术参数表 (Tech Specs) --- */
+        .tech-table { width: 100%; border-collapse: collapse; margin-top: 20px; background: var(--white); box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+        .tech-table th, .tech-table td { padding: 15px; border: 1px solid #eee; text-align: left; }
+        .tech-table th { background: var(--primary-blue); color: var(--white); width: 30%; }
+        .tech-table tr:nth-child(even) { background: #f9f9f9; }
+
+        /* --- 7. 询盘表单 (Contact Form) --- */
+        .contact-section { background: var(--primary-blue); color: var(--white); padding: 80px 20px; }
+        .contact-container { max-width: 1200px; margin: 0 auto; display: flex; gap: 50px; flex-wrap: wrap; }
+        .contact-info { flex: 1; min-width: 300px; }
+        .contact-form { flex: 1; min-width: 300px; background: var(--white); padding: 40px; border-radius: 8px; color: var(--text-dark); }
+        
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 5px; font-weight: 600; }
+        .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 4px; }
+        .btn-submit { background: var(--safety-yellow); color: #000; width: 100%; padding: 15px; border: none; font-weight: bold; font-size: 16px; cursor: pointer; border-radius: 4px; }
+        .btn-submit:hover { background: #e6b800; }
+
+        /* --- 8. 页脚 (Footer) --- */
+        footer { background: #1a1a1a; color: #888; padding: 40px 20px; text-align: center; border-top: 5px solid var(--safety-yellow); }
+
+        /* 移动端适配 */
+        @media (max-width: 768px) {
+            .nav-menu { display: none; } /* 简化处理，移动端隐藏菜单 */
+            .hero h1 { font-size: 32px; }
+            .contact-
